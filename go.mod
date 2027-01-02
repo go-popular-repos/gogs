@@ -1,6 +1,6 @@
 module gogs.io/gogs
 
-go 1.18
+go 1.24
 
 require (
 	github.com/Masterminds/semver/v3 v3.2.1
@@ -64,7 +64,7 @@ require (
 
 require (
 	bitbucket.org/creachadair/shell v0.0.7 // indirect
-	github.com/Azure/go-ntlmssp v0.0.0-20220621081337-cb9428e4ac1e // indirect
+	github.com/Azure/go-ntlmssp v0.1.1 // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bgentry/speakeasy v0.1.0 // indirect
